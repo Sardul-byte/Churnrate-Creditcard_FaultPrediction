@@ -1,0 +1,49 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.venv/
+venv/
+ENV/
+env/
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Ignore Mac/Windows hidden files
+*.~
+
+# Ignore Python bytecode cache
+*.pyc
+
+# Ignore package build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Ignore notebook output files
+*.nb.html
+
+# Ignore workspace-specific files
+*.sublime-workspace
+*.sublime-project
