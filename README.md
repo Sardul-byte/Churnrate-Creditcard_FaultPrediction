@@ -68,4 +68,4 @@ jupyter notebook Credit_risk_prediction_model.ipynb
 
 ## License
 
-This repository does not currently include a license. Add one if you want to make the work open source.
+This repository does not currently include a license. Add one if you want to make the work open source
